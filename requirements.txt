@@ -1,0 +1,12 @@
+streamlit
+pandas
+ollama
+pydantic
+pdfplumber
+easyocr
+chromadb
+tokenizers<1.0.0
+langchain-core
+langchain-ollama
+langchain-text-splitters
+qrcode[pil]
